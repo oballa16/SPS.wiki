@@ -9,5 +9,5 @@
 5. Created the Git repository and learned Git. How to use the main commands of push,pull,add, commit and clone.
 6. Kristian was assigned to gather information.
 
-**Week 1**
+## **Week 1**
 
