@@ -1,7 +1,7 @@
-**Team Report**
+# **Team Report**
 
 
-**Week 2**
+## **Week 2** **11/0319 -1/7/03/19**
 1. First we choose the topic of our project. Our software solution will be SPS - State Police System. All members agreed on this topic.
 2. Set the daily chatting communication to be handled through WhatsApp.
 3. Divided the team roles.
