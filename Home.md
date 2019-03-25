@@ -1,6 +1,6 @@
 # **Team Report**
 
-## **Week3 ** **18/03/19 - 24/03/19 **
+## **Week3 18/03/19 - 24/03/19 **
 1. During this week, the main goal was to decide the system requirements and the features of our application. 
 2. We created some sketch on A4 papers, that serve as the basic idea of our application.
 3. Decided to do a simple website for the client - side of the police system, that will have just some simple services and mostly media and news. 
