@@ -4,7 +4,7 @@
 
 
 
-WEEK 3 - 
+WEEK 3 - Third Week , we got to know a little better the idea of our project , as we have so far thought about the content that our application will contain. I got some informations regarding the inner structure of the police and the ideas that we will follow while working on the project. Also , I started following Laravel tutorials , since our back-end will be implemented in Laravel. Further tasks are to be assigned in the upcoming weeks.
 
 
 
