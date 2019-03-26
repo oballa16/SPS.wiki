@@ -6,7 +6,7 @@
 
 
  
-**Week 3 - 18/03/19 - 24/03/19 ** 
+**Week 3 - 18/03/19 - 24/03/19 ** Third week, I gave some ideas what our project will contain. We created some sketches on A4 that show the idea of how our project will look. I gave the idea that the Police will have the information about the persons who have penal precedent in our application and if the police officer searches his name this information will be provided. 
 
 
 
