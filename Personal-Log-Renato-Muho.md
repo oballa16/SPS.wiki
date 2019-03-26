@@ -16,4 +16,4 @@ or "SPS" for short,I personally learned about basic Git commands like Push, Pull
 After distributing the tasks to each member we started picking up skills from what we conversed about earlier so we could put them to use later on. 
 What needs still dicussion is deciding on which Front End technology needs to be utilized between Angular and React
 
-Week 1
+## Week 1
