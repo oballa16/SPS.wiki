@@ -7,9 +7,7 @@
 
 
 ## **Week 3** - **18/03/19 - 24/03/19**
-
-
-
+During the third week each member of the group had an idea. My personal proposoal presented was the different roles of police ranks such as Regular Police, Traffic Police, Detective or Internal Affairs.
 
 ## **Week 2** - **11/03/19 - 17/03/19**
 On the second week, after establishing the group subject which is "State Police System" 
