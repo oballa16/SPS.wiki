@@ -1,14 +1,27 @@
+## **Week 4** **25/03/19 - 31/03/19** 
+This week I downloaded & worked on the programs we are using for our project: 
+* Git 
+* Github Desktop
+* Composer
+* Xampp
+* Laravel.
+Mostly we work on Laravel. 
+
+After this, I did all the sketches for our project such as:
+Login, Dashboard, Profile, Services, Homepage, Navigation Bar, Our Team
 
 
 
 
-**Week 3 - 18/03/19 - 24/03/19** Third week, I gave some ideas what our project will contain. We created some sketches on A4 that show the idea of how our project will look. I gave the idea that the Police will have the information about the persons who have penal precedent in our application and if the police officer searches his name this information will be provided. 
+**Week 3 - 18/03/19 - 24/03/19** 
+Third week, I gave some ideas what our project will contain. We created some sketches on A4 that show the idea of how our project will look. I gave the idea that the Police will have the information about the persons who have penal precedent in our application and if the police officer searches his name this information will be provided. 
 
 
 
 
 
-**Week 2 - 11/03/19 - 17/03/19** I open github and learned its commands(Push,Pull,Add & Commit). I gave some ideas what we were going to work and as a group we decided for the best idea SPS - State Police System.
+**Week 2 - 11/03/19 - 17/03/19** 
+I open github and learned its commands(Push,Pull,Add & Commit). I gave some ideas what we were going to work and as a group we decided for the best idea SPS - State Police System.
 
 
 
