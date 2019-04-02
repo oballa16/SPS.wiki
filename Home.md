@@ -1,6 +1,6 @@
 # **Team Report**
 
-## **Week 4** **25/03/19 **- **31/03/2019**
+## **Week 4** 25/03/19 - **31/03/2019**
 1.  This week, the front-page of the site was created.
 2.  A Login interface was added.
 3.  The Database was partly created with the initial tables.
