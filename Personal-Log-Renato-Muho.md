@@ -5,6 +5,9 @@
 
 
 
+## **Week 4** - **25/03/19 - 31/03/19**
+During this week I downloaded and installed git and github desktop as Orgesi says that it makes matters easier. In order to work with Laravel I downloaded and installed Composer. After the installation of Composer I opened Command Prompt and wrote the following command "composer global require laravel/installer", which means the Laravel installation is complete.
+After that I worked with the HTML and CSS of our project
 
 ## **Week 3** - **18/03/19 - 24/03/19**
 During the third week each member of the group had to present an idea. My personal proposoal presented was the different roles of police ranks such as Regular Police, Traffic Police, Detective or Internal Affairs.
