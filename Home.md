@@ -1,18 +1,25 @@
 # **Team Report**
 
+## **Week 4** **25/03/19 **- **31/03/2019**
+1.  This week, the front-page of the site was created.
+2.  A Login interface was added.
+3.  The Database was partly created with the initial tables.
+4.  We did the Requirements Specifications completely where we explained the functionality of our program.
+5.  Started the coding of the back-end in Laravel. 
+
 ## **Week 3** **18/03/19 - 24/03/19**
 1. During this week, the main goal was to decide the system requirements and the features of our application. 
 2. We created some sketch on A4 papers, that serve as the basic idea of our application.
 3. Decided to do a simple website for the client - side of the police system, that will have just some simple services and mostly media and news. 
-4. The core system would be serving the State Police. There will be a Login and Register and we decided primarily that there will be 4 different roles such as Regular Police, Traffic Police, Detective and Internal Affairs. 
+4. The core system would be serving the State Police. There will be a Login and Register and we decided primarily that there will be 4 different roles such as Regular Police, Traffic Police, Detective, and Internal Affairs. 
 5. 
 
 ## **Week 2** **11/03/19 -17/03/19**
-1. First we choose the topic of our project. Our software solution will be SPS - State Police System. All members agreed on this topic.
+1. First, we choose the topic of our project. Our software solution will be SPS - State Police System. All members agreed on this topic.
 2. Set the daily chatting communication to be handled through WhatsApp.
 3. Divided the team roles.
 4. Agreed on creating a Web Application using PHP and Laravel Framework for the back-end and still in a doubt for the front-end between AngularJs vs ReactJs.
-5. Created the Git repository and learned Git. How to use the main commands of push,pull,add, commit and clone.
+5. Created the Git repository and learned Git. How to use the main commands of push, pull, add, commit and clone.
 6. Kristian was assigned to gather information.
 
 ## **Week 1**
