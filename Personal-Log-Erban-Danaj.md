@@ -1,6 +1,6 @@
 week
-msove git msov a komanda baz
-dhashe iden se si do jete te strukturuara file reports dhe cases. There will be different types of cases that will be investigated.
+I learned basic GIT commands
+I gave an idea how the file reports and cases will be structured. There will be different types of cases that will be investigated.
 
 week 4
 
