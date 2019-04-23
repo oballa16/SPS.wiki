@@ -1,5 +1,12 @@
 # **Team Report**
 
+## **Week 5 **   **01/04/19** - **06/04/19 **
+1. Renato and Kejdi did the front end of the first several pages.
+2. Orges did the back-end of authentication and security.
+3. Kristian improved the database.
+4. Silvio finalized the sketches. 
+
+
 ## **Week 4** 25/03/19 - **31/03/2019**
 1.  This week, the front-page of the site was created.
 2.  A Login interface was added.
