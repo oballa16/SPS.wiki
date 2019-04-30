@@ -1,4 +1,4 @@
-## **Week 7 **
+## **Week 7**
 ***
 In this week , I managed to create the php files for the news page , updated the existing files of the services page and home page which will be the first access for each user to the site. All the buttons in the main page were made responsive with a corresponding page to redirect to. Also , i am currently developing the pHp file that will interact with the users , where the visitors will be able to obtain every service from the application , such as the file complaints , checking the tickets , etc. 
 
