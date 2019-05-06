@@ -1,10 +1,17 @@
-## **Week 7**
+## **Week 9**
+***
+I finished the design of several diagrams for Draft 2 and diagrams section. More specifically , I was in charge of the Activity Diagrams , Entity Relation Diagram , Class Diagrams and Component.
+## **Week 8**
 ***
 In this week , I managed to create the php files for the news page , updated the existing files of the services page and home page which will be the first access for each user to the site. All the buttons in the main page were made responsive with a corresponding page to redirect to. Also , i am currently developing the pHp file that will interact with the users , where the visitors will be able to obtain every service from the application , such as the file complaints , checking the tickets , etc. 
+.Also,  I started the work with the diagrams for requirements specification (draft 2) and the Diagrams section,
+## **Week 7**
+***
+MIDTERM WEEK
 
 ## **WEEK 6 08/04/19 - 12/04/19**
 ***
-
+Reconfigured index page , made the buttons functional. When we had the group meeting today I was assigned to start creating services page.
  MIDTERM WEEK
 
 ## **Week 5 01/04/19 - 06/04/19**
