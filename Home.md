@@ -1,6 +1,22 @@
 # **Team Report**
 
-## **Week 5**   **01/04/19** - **06/04/19**
+## **Week 8** **22/04/19** - **28/04/19**
+
+## **Week 7** **15/04/19** - **21/04/19**
+
+Midterm week. Not much was done.
+
+## **Week 6**  **08/04/19** - **14/04/19**
+During this week we worked on use cases.
+1. I did the use cases for Employee and Police Officer.
+2. Kristian worked with use cases on the other 2 actors ( Chief Police Officer and Internal Affairs Officer)
+while Erban worked on Citizen Use Cases.
+3. Renato and Kejdi extended the User Scenarios table. 
+4. Silvio was tasked to create the DB Schema after Kristian implemented it. 
+
+
+
+## **Week 5**   **01/04/19** - **07/04/19**
 1. Renato and Kejdi did the front end of the first several pages.
 2. Orges did the back-end of authentication and security.
 3. Kristian improved the database.
