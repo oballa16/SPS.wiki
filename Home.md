@@ -1,6 +1,18 @@
 # **Team Report**
 
+## **Week 9** **29/04/19** - **05/05/19**
+This week focus was on Diagrams and 2nd Draft Requirements.
+
+
+
+
 ## **Week 8** **22/04/19** - **28/04/19**
+1. After creating the Use Cases, I did the Use Cases extended with summary, actor, precondition, description, and postcondition. 
+2. Kristian worked on Activity Diagrams. He did the 6 first diagrams. 
+3.  In the coding aspect: 
+    - the Services page was completed by Kristian and Renato
+    - Renato and Silvio fixed the main page of the application and the Team Section
+    - Erban and Orges fixed the database connection and login via @policiashtetit.gov.al
 
 ## **Week 7** **15/04/19** - **21/04/19**
 
