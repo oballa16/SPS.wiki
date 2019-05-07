@@ -2,12 +2,18 @@
 
 ## **Week 9** **29/04/19** - **05/05/19**
 This week focus was on Diagrams and 2nd Draft Requirements.
+I did the Use Case Diagrams and half of State Diagrams.
+Kristian did the remaining part of Activity Diagram and half of State Diagrams.
+Renato did DFD level 0.
+Kejdi and Silvio worked on Object Diagram.
+Erban fixed the requirements draft. 
+The team is working on Class Diagram, Sequence Diagram, Collaboration Diagram, Component and Deployment Diagram.
 
 
 
 
 ## **Week 8** **22/04/19** - **28/04/19**
-1. After creating the Use Cases, I did the Use Cases extended with summary, actor, precondition, description, and postcondition. 
+1. After creating the Use Cases, I did the Use Cases extended with summary, actor, precondition, description, and post condition. 
 2. Kristian worked on Activity Diagrams. He did the 6 first diagrams. 
 3.  In the coding aspect: 
     - the Services page was completed by Kristian and Renato
