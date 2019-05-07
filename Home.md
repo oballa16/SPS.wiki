@@ -2,12 +2,12 @@
 
 ## **Week 9** **29/04/19** - **05/05/19**
 This week focus was on Diagrams and 2nd Draft Requirements.
-I did the Use Case Diagrams and half of State Diagrams.
-Kristian did the remaining part of Activity Diagram and half of State Diagrams.
-Renato did DFD level 0.
-Kejdi and Silvio worked on Object Diagram.
-Erban fixed the requirements draft. 
-The team is working on Class Diagram, Sequence Diagram, Collaboration Diagram, Component and Deployment Diagram.
+1. I did the Use Case Diagrams and half of State Diagrams.
+2. Kristian did the remaining part of Activity Diagram and half of State Diagrams.
+3. Renato did DFD level 0.
+4. Kejdi and Silvio worked on Object Diagram.
+5. Erban fixed the requirements draft. 
+6. The team is working on Class Diagram, Sequence Diagram, Collaboration Diagram, Component and Deployment Diagram.
 
 
 
