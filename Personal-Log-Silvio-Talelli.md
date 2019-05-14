@@ -1,3 +1,31 @@
+##**Week 9** **29/04/19 - 05/05/19**
+During this week I and Kejdi worekd on Object Diagram.
+
+
+
+
+##**Week 8** **22/04/19 - 28/04/19**
+During this week Renato and I fixed the main page of the application and the Team Section.
+
+
+
+##**Week 7** **15/04/19 - 21/04/19**
+Midterm week not much was done this time.
+
+
+
+##**Week 6** **08/04/19 - 14/04/19**
+During this week I worked on use cases.
+I created the DB Schema after Kristian implemented it.
+
+
+
+##**Week 5** **01/04/19 - 07/04/19**
+In week 5 I finalied the skethes.
+
+
+
+
 ## **Week 4** **25/03/19 - 31/03/19** 
 This week I downloaded & worked on the programs we are using for our project: 
 * Git 
