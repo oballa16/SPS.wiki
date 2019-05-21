@@ -5,7 +5,7 @@ I worked on Object, DB schema with Silvio, and user scenarios table extended.
 During this week ,I worked on Object Diagram .
 
 ### Week 8 22/04/19 - 28/04/19
-This week worked with I by fixing the main page of the application and the Team Section
+This week I worked with coding by fixing the main page of the application and the Team Section
 
 ### Week 7 - 15/04/19 - 21/04/19
 Midterms week
