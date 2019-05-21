@@ -1,7 +1,7 @@
-###Week 9 29/04/19 - 05/05/19
+### Week 9 29/04/19 - 05/05/19
 I worked on Object Diagram .
 
-###Week 8 22/04/19 - 28/04/19
+### Week 8 22/04/19 - 28/04/19
 I fixed the main page of the application and the Team Section
 
 ### Week 7 - 15/04/19 - 21/04/19
