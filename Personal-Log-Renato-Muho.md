@@ -1,4 +1,7 @@
 
+## **Week 10** - **06/05/19 - 12/05/19**
+What I worked on during this week was Deployment Diagrams. I also completed 2 out of 6 from State Diagrams, more specifically Citizen State Diagrams that didn't require any log ins. Moreover I dealt with the document and also Data Flow Diagram Level 1.
+
 ## **Week 9** - **29/04/19 - 05/05/19**
 This week topic was Diagrams and second Draft Requirements. I was personally working on DFD level 0.
 Apart from that, everyone in the team worked on Class Diagram, Sequence Diagram, Collaboration Diagram, Component & Deployment Diagram.
