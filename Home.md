@@ -1,5 +1,18 @@
 # **Team Report**
 
+
+## Week 10 ** 06/05/19** - **12/05/19**
+1. The draft and all diagrams were finished.
+2. Use Cases, User Scenarios, Sequence Diagrams, Component Diagram, DFD level 1 and 2 and the requirements document.
+3. Class Diagram and Collaboration, 2 out of 6 from State Diagrams, all of Activity Diagrams, ERD were done by Kristian.
+4. Renato did: Deployment Diagram, 2 out of 6 from State Diagrams ( Citizen State Diagrams) and worked with document.
+5. Silvio worked on Object and DB schema, Sketches.
+6. Kejdi worked on Object, DB schema with Silvio. 
+7. Erban did DFD level 0.
+
+
+
+
 ## **Week 9** **29/04/19** - **05/05/19**
 This week focus was on Diagrams and 2nd Draft Requirements.
 1. I did the Use Case Diagrams and half of State Diagrams.
@@ -17,8 +30,9 @@ This week focus was on Diagrams and 2nd Draft Requirements.
 2. Kristian worked on Activity Diagrams. He did the 6 first diagrams. 
 3.  In the coding aspect: 
     - the Services page was completed by Kristian and Renato
-    - Renato and Silvio fixed the main page of the application and the Team Section
+    - Kejdi and Silvio fixed the main page of the application and the Team Section
     - Erban and Orges fixed the database connection and login via @policiashtetit.gov.al
+    - 
 
 ## **Week 7** **15/04/19** - **21/04/19**
 
