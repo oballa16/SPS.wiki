@@ -1,3 +1,10 @@
+**Week 10** **06/05/19 - 12/05/19**
+During this week I worked on Object and DB schema, Sketches.
+
+
+
+
+
 **Week 9** **29/04/19 - 05/05/19**
 During this week I and Kejdi worekd on Object Diagram.
 
