@@ -1,13 +1,13 @@
 # **Team Report**
 
 
-## Week 10 ** 06/05/19** - **12/05/19**
+## Week 10 **06/05/19** - **12/05/19**
 1. The draft and all diagrams were finished.
-2. Use Cases, User Scenarios, Sequence Diagrams, Component Diagram, DFD level 1 and 2 and the requirements document.
+2. Use Cases, User Scenarios, Sequence Diagrams, Component Diagram, DFD level 2 and the requirements document.
 3. Class Diagram and Collaboration, 2 out of 6 from State Diagrams, all of Activity Diagrams, ERD were done by Kristian.
-4. Renato did: Deployment Diagram, 2 out of 6 from State Diagrams ( Citizen State Diagrams) and worked with document.
+4. Renato did: Deployment Diagram, 2 out of 6 from State Diagrams ( Citizen State Diagrams) and worked with document and DFD level 1.
 5. Silvio worked on Object and DB schema, Sketches.
-6. Kejdi worked on Object, DB schema with Silvio. 
+6. Kejdi worked on Object, DB schema with Silvio, and user scenarios table extended. 
 7. Erban did DFD level 0.
 
 
