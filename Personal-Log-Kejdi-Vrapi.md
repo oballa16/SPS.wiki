@@ -1,4 +1,6 @@
-Kejdi worked on Object, DB schema with Silvio, and user scenarios table extended.
+### Week 10 06/05/19 - 12/05/19
+I worked on Object, DB schema with Silvio, and user scenarios table extended.
+
 ### Week 9 29/04/19 - 05/05/19
 I worked on Object Diagram .
 
