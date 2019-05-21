@@ -2,7 +2,7 @@
 midterms week
 
 ### Week 6 - 08/04/19 - 14/04/19
-I worked with use cases.
+I worked with User Scenarios Table
  
 ### Week 5 - 1/04/19 - 07/04/19
 I worked with HTML.
