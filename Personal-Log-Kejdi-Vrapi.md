@@ -1,7 +1,10 @@
+Week 9 29/04/19 - 05/05/19
+I worked on Object Diagram .
+
 Week 8 22/04/19 - 28/04/19
 
 ### Week 7 - 15/04/19 - 21/04/19
-midterms week
+Midterms week
 
 ### Week 6 - 08/04/19 - 14/04/19
 I worked with User Scenarios Table
