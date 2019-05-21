@@ -1,6 +1,10 @@
+## **Week 10**
+***
+Final delivery of the diagrams. In an overall , all the diagrams i worked with were: Activity Diagrams, State Diagrams(part of them), ER Diagram , Class Diagrams , Collaboration Diagrams. As for the coding section , we are still developing the page and its functionalities, whereas Orges and I are handling the back-end.
+
 ## **Week 9**
 ***
-I finished the design of several diagrams for Draft 2 and diagrams section. More specifically , I was in charge of the Activity Diagrams , Entity Relation Diagram , half of State Diagrams. I was assigned to work with Class and Sequence Diagrams.
+I finished the design of several diagrams for Draft 2 and diagrams section. More specifically , I was in charge of the Activity Diagrams , Entity Relation Diagram , half of State Diagrams. I was assigned to work with Class Diagrams.
 ## **Week 8**
 ***
 In this week , I managed to create the php files for the news page , updated the existing files of the services page and home page which will be the first access for each user to the site. All the buttons in the main page were made responsive with a corresponding page to redirect to. Also , i am currently developing the pHp file that will interact with the users , where the visitors will be able to obtain every service from the application , such as the file complaints , checking the tickets , etc. 
