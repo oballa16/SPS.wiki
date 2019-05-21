@@ -2,7 +2,7 @@
 I worked on Object, DB schema with Silvio, and user scenarios table extended.
 
 ### Week 9 29/04/19 - 05/05/19
-I worked on Object Diagram .
+During this week ,I worked on Object Diagram .
 
 ### Week 8 22/04/19 - 28/04/19
 I fixed the main page of the application and the Team Section
