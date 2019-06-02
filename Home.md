@@ -1,10 +1,30 @@
-# **Team Report**
+# **Team Report by Orges Balla**
+
+## Week 13 **27/05/2019** - **02/06/19 **
+
+
+
+## Week 12 **20/05/2019** - **26/05/19**
+1. Also for this week coding was the main focus.
+2. I worked on every feature and functionality of Police Officer.
+3. Kristian worked on Tickets, Complaints, and employee.
+4. The other members of the team worked on the front - end, and design.
+
+
+
+## Week 11 **13/05/19** - **19/05/19 **
+1. The main focus of this week was the coding part.
+2. Kristian and I worked on the back-end functionalities of Employee and Officer.
+3. Renato and Kejdi worked on the front page and the news page.
+4. Silvio and Erban had to organize the Services page.
+
+
 
 
 ## Week 10 **06/05/19** - **12/05/19**
-1. The draft and all diagrams were finished.
+1. The draft and all the diagrams were finished.
 2. Use Cases, User Scenarios, Sequence Diagrams, Component Diagram, DFD level 2 and the requirements document.
-3. Class Diagram and Collaboration, 2 out of 6 from State Diagrams, all of Activity Diagrams, ERD were done by Kristian.
+3. Class Diagram and Collaboration, 2 out of 6 from State Diagrams, all of the Activity Diagrams, ERD were done by Kristian.
 4. Renato did: Deployment Diagram, 2 out of 6 from State Diagrams ( Citizen State Diagrams) and worked with document and DFD level 1.
 5. Silvio worked on Object and DB schema, Sketches.
 6. Kejdi worked on Object, DB schema with Silvio, and user scenarios table extended. 
@@ -16,17 +36,17 @@
 ## **Week 9** **29/04/19** - **05/05/19**
 This week focus was on Diagrams and 2nd Draft Requirements.
 1. I did the Use Case Diagrams and half of State Diagrams.
-2. Kristian did the remaining part of Activity Diagram and half of State Diagrams.
+2. Kristian did the remaining part of the Activity Diagram and half of State Diagrams.
 3. Renato did DFD level 0.
 4. Kejdi and Silvio worked on Object Diagram.
 5. Erban fixed the requirements draft. 
-6. The team is working on Class Diagram, Sequence Diagram, Collaboration Diagram, Component and Deployment Diagram.
+6. The team is working on Class Diagram, Sequence Diagram, Collaboration Diagram, Component, and Deployment Diagram.
 
 
 
 
 ## **Week 8** **22/04/19** - **28/04/19**
-1. After creating the Use Cases, I did the Use Cases extended with summary, actor, precondition, description, and post condition. 
+1. After creating the Use Cases, I did the Use Cases extended with summary, actor, precondition, description, and postcondition. 
 2. Kristian worked on Activity Diagrams. He did the 6 first diagrams. 
 3.  In the coding aspect: 
     - the Services page was completed by Kristian and Renato
