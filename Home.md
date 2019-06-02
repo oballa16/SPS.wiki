@@ -1,7 +1,13 @@
 # **Team Report by Orges Balla**
 
-## Week 13 **27/05/2019** - **02/06/19 **
-
+## Week 13 **27/05/2019** - **02/06/19**
+1. The team worked on fixing parts of Documentation.
+2. I worked on editing the functional requirements and naming Use Cases properly. Also many tasks in coding. 
+3. Renato created new designs.
+4. Kristian was assigned to fix Activity Diagrams.
+5. Erban was assigned to edit some of the State Diagrams since they had errors.
+6. Kejdi did the new page of Team Members.
+7. Silvio edited the front page. 
 
 
 ## Week 12 **20/05/2019** - **26/05/19**
