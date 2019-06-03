@@ -1,27 +1,27 @@
-## **Week 13**
+## **Week 13 27/05/2019 - 02/06/19**
 ***
 Back to the draft. This time it is the final draft that is to be prepared. I worked with fixing the Activity Diagrams and am currently working with some other diagrams in order to finish the draft.
 
-## **Week 12**
+## **Week 12 20/05/2019 - 26/05/19**
 ***
 This week we kept on coding for the back-end side. The main point of this week for me was to work with the Tickets service where citizens can check their parking/other tickets. Also i worked with the complaints interface and the Police Employee interface, who has to see/add every thing that the citizens send.
 
-## **Week 11**
+## **Week 11 13/05/19 - 19/05/19**
 ***
 We started working with the interfaces of users. I worked with Orges regarding the back-end coding and functionalities of Police Employee and Police Officer.
 
-## **Week 10**
+## **Week 10 06/05/19 - 12/05/19**
 ***
 Final delivery of the diagrams. In an overall , all the diagrams i worked with were: Activity Diagrams, State Diagrams(part of them), ER Diagram , Class Diagrams , Collaboration Diagrams. As for the coding section , we are still developing the page and its functionalities, whereas Orges and I are handling the back-end.
 
-## **Week 9**
+## **Week 9 29/04/19 - 05/05/19**
 ***
 I finished the design of several diagrams for Draft 2 and diagrams section. More specifically , I was in charge of the Activity Diagrams , Entity Relation Diagram , half of State Diagrams. I was assigned to work with Class Diagrams.
-## **Week 8**
+## **Week 8 22/04/19 - 28/04/19**
 ***
 In this week , I managed to create the php files for the news page , updated the existing files of the services page and home page which will be the first access for each user to the site. All the buttons in the main page were made responsive with a corresponding page to redirect to. Also , i am currently developing the pHp file that will interact with the users , where the visitors will be able to obtain every service from the application , such as the file complaints , checking the tickets , etc. 
 .Also,  I started the work with the diagrams for requirements specification (draft 2) and the Diagrams section,
-## **Week 7**
+## **Week 7 15/04/19 - 21/04/19**
 ***
 MIDTERM WEEK
 
