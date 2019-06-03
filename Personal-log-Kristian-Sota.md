@@ -1,3 +1,15 @@
+## **Week 13**
+***
+Back to the draft. This time it is the final draft that is to be prepared. I worked with fixing the Activity Diagrams and am currently working with some other diagrams in order to finish the draft.
+
+## **Week 12**
+***
+This week we kept on coding for the back-end side. The main point of this week for me was to work with the Tickets service where citizens can check their parking/other tickets. Also i worked with the complaints interface and the Police Employee interface, who has to see/add every thing that the citizens send.
+
+## **Week 11**
+***
+We started working with the interfaces of users. I worked with Orges regarding the back-end coding and functionalities of Police Employee and Police Officer.
+
 ## **Week 10**
 ***
 Final delivery of the diagrams. In an overall , all the diagrams i worked with were: Activity Diagrams, State Diagrams(part of them), ER Diagram , Class Diagrams , Collaboration Diagrams. As for the coding section , we are still developing the page and its functionalities, whereas Orges and I are handling the back-end.
