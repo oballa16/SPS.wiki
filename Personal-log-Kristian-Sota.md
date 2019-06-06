@@ -1,3 +1,8 @@
+## **Week 14 02/06/2019 - 08/06/19 (Last Week)**
+***
+Final touches were given to the application in coding. I worked with the Internal Affairs Interface where i created the Police Employee Lookup page , where the IA Officer could choose to open the employee's profile and then redirect to the user profile page. Then , the IA could start an investigation , as i created a start investigation page for the officer to enter all details regarding the investigation. Also , i contributed in other parts of coding of the page.
+Regarding the documentation, we prepared the final draft for the project. I fixed the State Diagrams,Activity Diagrams and build the DFD Level 2 Diagram.
+
 ## **Week 13 27/05/2019 - 02/06/19**
 ***
 Back to the draft. This time it is the final draft that is to be prepared. I worked with fixing the Activity Diagrams and am currently working with some other diagrams in order to finish the draft.
